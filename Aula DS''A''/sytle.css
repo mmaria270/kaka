@@ -1,0 +1,24 @@
+body {
+    background-color: rgb(3, 3, 65);
+}
+#JJK{
+     width:50;
+     display:block;
+     margin: 0 auto;
+}
+h1{
+    color: rgb(247, 247, 247);
+    text-align: center;
+    font-size: 60;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+p{
+   color: aliceblue;
+   text-align: center;
+    font-size: 50;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#JJK{
+    width: 50%
+}
